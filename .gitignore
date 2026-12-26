@@ -1,0 +1,6 @@
+outputs/
+*.sqlite
+kjumoku_data/
+public/kjumoku_config.php
+__pycache__/
+.env

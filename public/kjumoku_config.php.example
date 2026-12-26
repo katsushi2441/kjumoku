@@ -1,0 +1,15 @@
+<?php
+/** Kurage 樹木点検台帳 の設定。このファイルを kjumoku_config.php という名前で、kjumoku.php と同じ場所に置く。 */
+define('JM_ORG_NAME', '株式会社サンプル造園');          // 画面と報告書に出す会社の名前
+define('JM_ORG_TEL', '');                               // 報告書に出す電話番号
+define('JM_ORG_NOTE', '');                              // 報告書に出す許可・資格など（書いたとおりに出す。空なら出さない）
+define('JM_SETUP_PASS', '');                            // 最初の1人を登録するときだけ使う合言葉。長いものを決めて書く。登録が済んだら消してよい
+
+// AI（MCP）の窓口。空なら窓口は閉じている（docs/02_ai_mcp.md）
+define('JM_API_TOKEN', '');
+// 写真・PDF の1ファイルの大きさの上限（MB）。サーバーの upload_max_filesize と post_max_size もあわせて確かめる
+define('JM_FILE_MAX_MB', 10);
+// 画面の色（初めは #4a7c2c）
+// define('JM_BRAND_COLOR', '#4a7c2c');
+// データの置き場（初めは kjumoku.php と同じ場所の kjumoku_data/。公開フォルダの外に置けるなら、そのほうが安全）
+// define('JM_DATA_DIR', __DIR__ . '/kjumoku_data');
