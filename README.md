@@ -11,6 +11,7 @@
 
 - MIT License / 株式会社エクスブリッジ
 - デモ: https://proto.exbridge.jp/kjumoku/ （架空の造園会社。訪問した人ごとに別のデータで、2日で消えます）
+- 導入版（Kurage App Store）: https://kappstore.exbridge.jp/app.php?id=bb87c9dbf736e87b
 - 置き方: [docs/01_setup.md](docs/01_setup.md) ／ AI のつなぎ方: [docs/02_ai_mcp.md](docs/02_ai_mcp.md) ／ 法令・指針の出どころ: [docs/03_sources.md](docs/03_sources.md) ／ 版と未確認のこと: [data/NOTICE.md](data/NOTICE.md)
 
 ## できること

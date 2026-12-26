@@ -87,7 +87,7 @@ footer{padding:26px 0 36px;text-align:center;font-size:13px;color:var(--mut)}foo
       <button class="btn cp" type="button" data-copy="<?= e($share . "\n" . $url . '#ref=copy-kjumoku') ?>">紹介文とURLをコピー</button>
       <span class="ok" hidden>コピーしました</span>
     </div>
-    <div class="btns"><a class="btn" href="kjumoku.php">デモを開く</a></div>
+    <div class="btns"><a class="btn" href="kjumoku.php">デモを開く</a> <a class="btn xb" href="https://kappstore.exbridge.jp/app.php?id=bb87c9dbf736e87b#ref=kjumoku-demo">導入版を見る</a></div>
     <p class="hint">架空の造園会社と、マンション・学校・工場の木の見本が入っています。あなた専用で、2日で消えます。現場担当の画面にも切り替えられます。</p>
   </div>
   <img class="mascot" src="kjumoku-mascot.png" width="240" height="240" alt="Kurage のマスコット">
